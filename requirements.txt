@@ -9,6 +9,6 @@ pendulum==0.8.0
 confcollect==0.2.3
 isodate==0.5.4
 python-dateutil==2.6.0
-aiohttp==2.2.2
+aiohttp==3.14.4
 aiostream==0.2.4
 boto==2.48.0
